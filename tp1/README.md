@@ -3,7 +3,7 @@
 **Étudiante :** Mariem El Houda NIASS — L2-SRTB — **Enseignant :** Dr Keba GUEYE
 
 > **NB :** travail réalisé **seule** (pas de binôme).
-> Le compte rendu complet, avec toutes les captures d'écran, est dans le fichier PDF de ce dossier.
+> Le compte rendu complet, avec toutes les captures d'écran, est envoyé à l'enseignant au format PDF.
 
 ---
 
