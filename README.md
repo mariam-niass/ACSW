@@ -14,8 +14,8 @@ UCAD — École Supérieure Polytechnique — Département Génie Informatique �
 | TP | Sujet | Dossier | Tag |
 |----|-------|---------|-----|
 | TP 1 | Le modèle client-serveur (MariaDB, Apache, clients Windows et VM2) | [`tp1/`](tp1/) | `tp1` |
-
-Chaque TP est rendu sous forme de **tag Git**. Les réponses aux questions se trouvent dans le fichier `README.md` du dossier de chaque TP.
+| TP 2 | Architectures 2-tiers et 3-tiers comparées | [tp2/](tp2/) | `tp2` |
+Chaque TP est rendu sous forme de **tag Git**. Le compte rendu (PDF) se trouve dans le dossier de chaque TP.
 
 ## Secrets
 
