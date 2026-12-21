@@ -15,6 +15,7 @@ UCAD — École Supérieure Polytechnique — Département Génie Informatique �
 |----|-------|---------|-----|
 | TP 1 | Le modèle client-serveur (MariaDB, Apache, clients Windows et VM2) | [`tp1/`](tp1/) | `tp1` |
 | TP 2 | Architectures 2-tiers et 3-tiers comparées | [tp2/](tp2/) | `tp2` |
+| TP 3 | Application web dynamique : HTTP, PHP et MariaDB | [tp3/](tp3/) | `tp3` |
 
 Chaque TP est rendu sous forme de **tag Git**. Le compte rendu (PDF) se trouve dans le dossier de chaque TP.
 
